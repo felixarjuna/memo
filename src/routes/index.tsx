@@ -117,6 +117,7 @@ function IndexPage() {
 						</p>
 					</div>
 					<Button
+						variant={"outline"}
 						onClick={() => setTheme(isDark ? "light" : "dark")}
 						aria-label={
 							isDark ? "Hellmodus aktivieren" : "Dunkelmodus aktivieren"
