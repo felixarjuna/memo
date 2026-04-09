@@ -1,0 +1,1 @@
+pnpm dlx shadcn@latest init --preset b1HwQnM7Ry --base base --template start

@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.einbuergerungstest-online.eu)",
+      "WebFetch(domain:www.bamf.de)",
+      "WebFetch(domain:www.einbuergerungstest-fragen.de)",
+      "Bash(python3 -c \"import pdfplumber; print\\('ok'\\)\")",
+      "Bash(python3 -c \"import pypdf; print\\('ok'\\)\")",
+      "Bash(pip install:*)",
+      "Bash(python3:*)",
+      "Bash(pip show:*)",
+      "Bash(where python3:*)",
+      "Bash(where python:*)",
+      "Bash(C:/Python312/python.exe -c \"import fitz; print\\('ok'\\)\")",
+      "Bash(C:/Python312/python.exe:*)",
+      "Bash(grep:*)",
+      "WebFetch(domain:oet.bamf.de)",
+      "WebFetch(domain:www.lebenindeutschland.eu)",
+      "WebFetch(domain:www.einbuergerungstest-online.de)",
+      "Skill(shadcn)",
+      "Bash(pnpm typecheck:*)",
+      "Bash(pnpm dev:*)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s http://localhost:3001/study/nw)",
+      "Bash(curl -s http://localhost:3001/stats)",
+      "WebFetch(domain:ui.shadcn.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npx shadcn@latest docs dropdown-menu)"
+    ]
+  }
+}
